@@ -1,0 +1,21 @@
+
+## Conclusiones del Proyecto
+
+* Se logró implementar exitosamente una prueba E2E automatizada del flujo de compra en la aplicación, validando de principio a fin el comportamiento esperado del sistema.
+* El uso de **Serenity BDD con Cucumber** permitió una **automatización más legible y mantenible**.
+* La adopción del **Page Object Model (POM)** ayudó a desacoplar la lógica de negocio de los localizadores, mejorando la **reusabilidad del código** y reduciendo el impacto ante cambios en la interfaz.
+* La integración con **Selenium Manager** simplificó la gestión de drivers, permitiendo que las pruebas se ejecuten sin configuraciones manuales adicionales, incluso con versiones recientes del navegador (Chrome 144).
+* Serenity proporcionó **reportes detallados y visuales**, incluyendo capturas automáticas por paso, lo que facilita el **análisis de fallos** y la trazabilidad de los escenarios ejecutados.
+
+* Durante el desarrollo se identificaron desafíos comunes en automatización UI, como:
+
+  * Sincronización de elementos dinámicos
+  * Manejo de eventos de espera
+  * Utilizar varios browsers para asegurar compatibilidad
+
+## 🔍 Valor agregado
+
+* Código estructurado y mantenible
+* Ejecución estable en navegadores modernos
+* Reportes claros para auditoría y análisis
+* Enfoque en buenas prácticas de automatización QA
